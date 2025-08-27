@@ -1,4 +1,4 @@
 Template Name: My Portfolio
-Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
+Template URL: https://MyPortfolio/
 Author: Jochobed Nzilani
 License: https://Jochobed/license/
